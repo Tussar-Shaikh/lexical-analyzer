@@ -1,0 +1,6 @@
+// Test 2: control flow, operators, delimiters
+while (count <= 100) {
+    if (a[0] == b) { a = a + 1; }
+    else { a = (b - 2) * c / 4; }
+    if (a != 0, b >= 1: c < d > e) return 0;
+}

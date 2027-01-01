@@ -1,0 +1,5 @@
+// Test 3: error handling
+int total@ = 5 $ 2;
+float y = 7.;
+if (!done) return "no end;
+int z = 42; // scanning continues

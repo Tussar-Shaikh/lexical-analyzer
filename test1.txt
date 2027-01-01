@@ -1,0 +1,4 @@
+// Test 1: declarations and literals
+int x = 10;
+float pi = 3.14;
+myVar_2 = "hello";
